@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+
+    <form action="success.html" method="get">
+        <fieldset>
+            <h1>Personal Details</h1>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required><br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="30"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <h1>Educational Details</h1>
+
+            <h3>SSC Details</h3>
+            <label for="sscSchool">School Name:</label>
+            <input type="text" id="sscSchool" name="sscSchool"><br><br>
+
+            <label for="sscGpa">GPA:</label>
+            <input type="text" id="sscGpa" name="sscGpa"><br><br>
+
+            <h3>Intermediate Details</h3>
+            <label for="interCollege">College Name:</label>
+            <input type="text" id="interCollege" name="interCollege"><br><br>
+
+            <label for="interMarks">Total Marks Obtained:</label>
+            <input type="text" id="interMarks" name="interMarks">
+        </fieldset>
+
+        <fieldset>
+            <h1>Sports</h1>
+            <label for="sport">Which sport do you play?</label>
+            <input type="text" id="sport" name="sport"><br><br>
+
+            <label for="awards">Do you have any medals or trophies?</label><br>
+            <input type="radio" id="awardsYes" name="awards" value="yes">
+            <label for="awardsYes">Yes</label>
+            <input type="radio" id="awardsNo" name="awards" value="no">
+            <label for="awardsNo">No</label>
+        </fieldset>
+
+        <br>
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
